@@ -14,6 +14,8 @@ _Zach Baldwin, "RPA for SSPs" Author_
 
 ## Phase 1
 
+The idea submission was validated and recommended for further investment.
+
 Closeout, April 2020
 
 ## Phase 2
@@ -24,7 +26,7 @@ Closeout, February 2022
 
 ## Phase 3
 
-Intensive development produced SSP validation rules, extensive automated tests, web-based documentation and validation tool, and guidance for how to integrate validation rules into third-party applications.
+Intensive development produced SSP validation rules, extensive automated tests, a web-based documentation and validation tool, and guidance for how to integrate validation rules into third-party applications.
 
 Closeout, August 2022
 
