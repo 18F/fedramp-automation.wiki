@@ -10,7 +10,7 @@ The 10x ASAP team completed its work in partnership with federal and private-sec
 
 [CMS](https://www.cms.gov/) administers Medicare, Medicaid, and other federal health care programs. The project team assisted CMS-sponsored CSPs with their OSCAL-based FedRAMP submissions, tailoring validation rules and associated tooling to their needs. Additionally, the project team provided guidance to CMS on OSCAL usage with its [Acceptable Risk Safeguards (ARS)](https://security.cms.gov/library/cms-acceptable-risk-safeguards-ars).
 
-# National Institute of Standards and Technology (NIST)
+## National Institute of Standards and Technology (NIST)
 
 [NIST](https://www.nist.gov/) funds the [OSCAL](https://pages.nist.gov/OSCAL/) project, which provides machine-readable representations of control catalogs, control baselines, system security plans, and assessment plans and results. The project team provided usage feedback to the OSCAL project.
 
