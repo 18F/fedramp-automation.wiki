@@ -18,7 +18,7 @@ The 10x ASAP team completed its work in partnership with federal and private-sec
 
 ## Cloud service provider #1
 
-The project team assisted a CSP produce a valid OSCAL SSP. The CSP manually crafted the OSCAL document using a schema-aware XML editor, and validated the document with the ASAP web-based interface.
+The project team helped a CSP produce a valid OSCAL SSP. The CSP manually crafted the OSCAL document using a schema-aware XML editor, and validated the document with the ASAP web-based interface.
 
 ## Cloud service provider #2
 
