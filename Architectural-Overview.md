@@ -20,5 +20,11 @@ This document will outline:
     * [Remote Resources](https://github.com/18F/fedramp-automation/blob/master/src/validations/docs/adr/0010-remote-resource-usage.md) - available via XSLT param element
     * [DNS Validation](https://github.com/18F/fedramp-automation/blob/master/src/validations/docs/adr/0011-dns-validation.md) - available in schematron validation rules.
 
-- high-level rationale with links to appropriate ADRs
+- high-level rationale with links to appropriate ADRs 
+  {Perhaps this was combined with the above?}
 - potential considerations for future changes
+  * [SchXSLT](https://github.com/schxslt/schxslt)
+    Port to use of this for Schematron evaluation.  Current transpilation tool is no longer being developed.
+  * [Saxon-EE integration](https://www.saxonica.com/saxon-js/index.xml)
+    This would allow for web based OSCAL Schema validation.  Has a monetary cost and not tested for use with the current online tool.
+  * 
