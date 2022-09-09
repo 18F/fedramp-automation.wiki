@@ -1,5 +1,13 @@
 This document will outline future work, with links to relevant Github issues:
 
 - technical decisions to be made
-- policy considerations - package definition, validation workflow, etc
-- technical debt? hopefully there will be none.
+  * Rev4 to Rev5 validation considerations
+  * FedRAMP vs non-FedRAMP schematron validations. - provide for NIST only validations (not that many due to most being handled by OSCAL Schema validation)
+  * Modularity of XSpec instances - pull out contexts that are duplicative to reduce code length and complexity, perhaps use external context files.
+- policy considerations - 
+  * Define what a complete FedRAMP OSCAL ATO package is, how it is structured, files required, etc,
+  * Expectations on OSCAL deliverable documents - 
+    * well-formed and valid OSCAL XML required before submission?  
+    * Having run against online tool, with X number of errors, prior to submission?
+- technical debt
+  * Existing Guide instructions are questionable in many cases.  These will need to be examined once the new guide is made available. (Rev 4)
