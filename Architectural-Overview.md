@@ -19,7 +19,6 @@ This document will outline:
     * [Multi-document Validation Rules] (https://github.com/18F/fedramp-automation/blob/master/src/validations/docs/adr/0009-multi-document-rules.md) - This was a major aspect of the Phase 4 work.  Basic validations are available, based on existing FedRAMP OSCAL Guides, for the four types of OSCAL documents.
     * [Remote Resources](https://github.com/18F/fedramp-automation/blob/master/src/validations/docs/adr/0010-remote-resource-usage.md) - available via XSLT param element
     * [DNS Validation](https://github.com/18F/fedramp-automation/blob/master/src/validations/docs/adr/0011-dns-validation.md) - available in schematron validation rules.
-    * 
 
 - high-level rationale with links to appropriate ADRs
 - potential considerations for future changes
