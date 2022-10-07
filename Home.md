@@ -2,4 +2,4 @@ The [10x-funded](https://10x.gsa.gov/) ASAP project was produced in cooperation 
 
 The project goal was to improve the efficiency of FedRAMP audit reviews and accelerate [Open Security Controls Assessment Language (OSCAL)](https://pages.nist.gov/OSCAL/) adoption, by producing automated validation rules for the FedRAMP System Security Plan (SSP), Security Assessment Plan (SAP), Security Assessment Report (SARs), and Plan of Action and Milestones (POA&M) document types.
 
-This wiki includes a summary of the work performed through the project's four phases, and a summary of maintenance requirements.
+This material summarizes the work performed through the project's four phases, recommendations for future work, and a summary of maintenance requirements.
