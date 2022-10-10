@@ -7,6 +7,7 @@ This document will outline future work, with links to relevant Github issues:
   * [Consider use of SchXSLT for future growth and maintainability.](https://github.com/18F/fedramp-automation/issues/529)
   * Remaining SAP and SAR issues based on Guide sections (in backlog) - require feedback from FedRAMP Automation Guide update work.
   * Modularity of XSpec instances - pull out contexts that are duplicative to reduce code length and complexity, perhaps use external context files.
+  * multi-document validation rules - [relevant ADR](https://github.com/GSA/fedramp-automation/blob/master/src/validations/docs/adr/0009-multi-document-rules.md)
 - policy considerations - 
   * Define what a complete FedRAMP OSCAL ATO package is, how it is structured, files required, etc,
   * Expectations on OSCAL deliverable documents - 
