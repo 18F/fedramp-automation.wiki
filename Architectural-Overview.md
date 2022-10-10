@@ -1,5 +1,3 @@
-# Project Architecture
-
 ## General Project Architectural Decisions
 
 * [Architectural Decisions were recorded](https://github.com/GSA/fedramp-automation/blob/master/documents/adr/0001-record-architecture-decisions.md)
