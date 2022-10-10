@@ -50,7 +50,7 @@ The structure of a complete FedRAMP OSCAL package is in need of definition. Such
 * Naming conventions
 * Method of defining metadata, such as a manifest document
 
-### Document validation process
+#### Document validation process
 
 In addition to the application of ASAP validation rules, the multi-step validation process needs to be defined and documented in the official guides. Such a process is not complicated, and is generally agreed upon:
 
