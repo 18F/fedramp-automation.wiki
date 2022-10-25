@@ -61,4 +61,4 @@ In addition to the application of ASAP validation rules, the multi-step validati
 
 ## Technical Debt
 
-* Existing Guide instructions are questionable in many cases. These will need to be examined once the new guide is made available. (Rev 4)
+* Existing Guide instructions are questionable in many cases. These will need to be examined once the new guide is made available. (Rev 4 and Rev 5)

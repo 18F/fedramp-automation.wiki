@@ -4,7 +4,7 @@
 
 [Relevant ADR](https://github.com/GSA/fedramp-automation/blob/master/documents/adr/0001-record-architecture-decisions.md)
 
-Core architectural are recorded in the Github repository as "Architectural Decision Records" (ADRs).
+Core architectural decisions are recorded in the Github repository as "Architectural Decision Records" (ADRs).
 
 ### Release and versioning strategy
 
@@ -98,3 +98,7 @@ Consider switching from [the current Schematron implementation](https://github.c
 ### Implement XML schema validation
 
 The web validation does not currently validate the XML schema, due to the lack of a suitable client-side option. A server-side validation, provided for instance via Saxon-EE, could be considered.
+
+### Implement Web-based FedRAMP Automation Guidance
+
+The current guide documents are difficult to maintain and update due to being PDF-based. A web-based guide would enable hyperlinks between pages, as well as enable a collaborative git-based workflow. A git-based workflow would support community contributions via pull-requests, as well as revision history.
