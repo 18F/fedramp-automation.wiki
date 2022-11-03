@@ -22,10 +22,10 @@ Closeout, February 2022
 
 The development phase produced SSP validation rules, extensive automated tests, a web-based documentation and validation tool, and guidance for integrating validation rules into third-party applications.
 
-Closeout, August 2022
+Closeout, August 2021
 
 ## Phase 4
 
 Validation rule development continued, producing additional SSP, SAP, SAR, and POA&M validation rules. In partnership with CMS, assistance was provided on internal OSCAL adoption, and a user-centered methodology was undertaken to assist, and learn from, CMS-sponsored FedRAMP applicants.
 
-Closeout, late-2023
+Closeout, November 2022
