@@ -28,4 +28,4 @@ Closeout, August 2021
 
 Validation rule development continued, producing additional SSP, SAP, SAR, and POA&M validation rules. In partnership with CMS, assistance was provided on internal OSCAL adoption, and a user-centered methodology was undertaken to assist, and learn from, CMS-sponsored FedRAMP applicants.
 
-Closeout, February 2022
+Closeout, February 2023
