@@ -10,6 +10,10 @@ Relevant issue: [Create FedRAMP validations for SP 800-53 rev5](https://github.c
 
 Implement validations for NIST RMF revision 5. This requires a [strategy for tagging](https://github.com/18F/fedramp-automation/issues/615) target revisions, or managing the distinction between revisions.
 
+[Add rev 5 to the web documentation](https://github.com/GSA/fedramp-automation/issues/385)
+
+Additionally, update the OSCAL guides for rev 5.
+
 ### FedRAMP vs non-FedRAMP schematron validations
 
 Relevant issue: [Create FedRAMP/non-FedRAMP split](https://github.com/18F/fedramp-automation/issues/477)
