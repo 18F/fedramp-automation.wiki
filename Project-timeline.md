@@ -16,7 +16,7 @@ Closeout, April 2020
 
 A prototype method of creating validation rules was created using Schematron.
 
-Closeout, February 2022
+Closeout, February 2021
 
 ## Phase 3
 
@@ -28,4 +28,4 @@ Closeout, August 2021
 
 Validation rule development continued, producing additional SSP, SAP, SAR, and POA&M validation rules. In partnership with CMS, assistance was provided on internal OSCAL adoption, and a user-centered methodology was undertaken to assist, and learn from, CMS-sponsored FedRAMP applicants.
 
-Closeout, February 2023
+Closeout, March 2023
